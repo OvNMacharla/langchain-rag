@@ -8,7 +8,7 @@ from langchain_classic.chains.combine_documents import (
     create_stuff_documents_chain,
 )
 from langchain_core.prompts import ChatPromptTemplate
-os.environ["GROQ_API_KEY"] = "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"
+#os.environ["GROQ_API_KEY"] = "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"
 
 vector_db_path = "./vector-db"
 collection_name = 'document_collection'
